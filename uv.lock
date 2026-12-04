@@ -4,11 +4,11 @@ requires-python = ">=3.10"
 
 [[package]]
 name = "click"
-version = "8.5.0"
+version = "8.5.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c7/0e/7fa0ef50764b67090eca4114772a2abf8b6148198475e54c660b97caeee6/click-8.5.0.tar.gz", hash = "sha256:ba0d2089de75ea0310e2dde03160e6ca10009947fb95a182f9b54021bb272e34", size = 382235, upload-time = "2026-08-26T13:33:14.56Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/45/37/edbf1b0707709013c0cf2e8317e03d97ed29bf4cac709fe328904ae92a38/click-8.5.1.tar.gz", hash = "sha256:9bbfada76703fd1d784b83eea012e3e8c6a001a876543ef104fa56aaaeb072b4", size = 399151, upload-time = "2026-11-06T17:37:01.021Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/50/6c0d534c5f134586a8e1ba4e330569e32f057e33372ae556463212fb4cd3/click-8.5.0-py3-none-any.whl", hash = "sha256:255bc9599cf7748b4b1a446ccc735421bd08a2ae529a8b88597d3de5664ee360", size = 125251, upload-time = "2026-08-26T13:33:12.928Z" },
+    { url = "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl", hash = "sha256:8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37", size = 126163, upload-time = "2026-11-06T17:36:59.287Z" },
 ]
 
 [[package]]
@@ -59,8 +59,8 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "click", specifier = "==8.5.0" },
-    { name = "pymarc", specifier = "==5.4.0" },
+    { name = "click", specifier = "==8.5.1" },
+    { name = "pymarc", specifier = "==5.4.1" },
     { name = "termcolor", specifier = "==3.3.0" },
 ]
 
@@ -99,11 +99,11 @@ wheels = [
 
 [[package]]
 name = "pymarc"
-version = "5.4.0"
+version = "5.4.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/19/77/f0e5774845a3c60b26da5dab344e391e9941eeb811a1685fb2ff01ae90c7/pymarc-5.4.0.tar.gz", hash = "sha256:b2016b1674d1956636c99b9bf95b31840c5cb8f22645672a660e66326371b2f3", size = 76224964, upload-time = "2026-07-02T12:12:51.002Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b5/c2/2987c000770079430c61c633dfc4534b42c212c0da7ea30f7c790cc7c9f1/pymarc-5.4.1.tar.gz", hash = "sha256:533271a4ce665fe3605d1be5625f9a349db2cfb67fb6e2db6b363677d3bc3a82", size = 76224586, upload-time = "2026-11-11T22:18:27.296Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f9/41/ed8ad9925859d66fe7135f64690ecb5c766e2969e9a52c23d1123df9eaf5/pymarc-5.4.0-py3-none-any.whl", hash = "sha256:10549ce513c191f77b081e5e505c02aca76f6b9f1164c47a326bb635b24a77eb", size = 161390, upload-time = "2026-07-02T12:12:55.949Z" },
+    { url = "https://files.pythonhosted.org/packages/81/71/ff14ba5b013ecdf492daf84fb1538128f9abd676b56c7f6ce693539c247e/pymarc-5.4.1-py3-none-any.whl", hash = "sha256:f63c38cde9f52706523d000c910bd9efcfc009b01be0895fa12573c3a6f2c59a", size = 159718, upload-time = "2026-11-11T22:18:02.032Z" },
 ]
 
 [[package]]
